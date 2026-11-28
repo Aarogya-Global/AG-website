@@ -1,0 +1,250 @@
+{
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/",
+      "highlight": true,
+      "pageHeader": {
+        "title": "Home",
+        "routes": [
+          {
+            "label": "Home"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Treatments",
+      "dropdown": [
+        {
+          "label": "Orthopaedics",
+          "href": "/specialties/orthopaedics",
+          "pageHeader": {
+            "title": "Orthopaedics",
+            "routes": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "Orthopaedics"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Cardiology",
+          "href": "/specialties/cardiology",
+          "pageHeader": {
+            "title": "Cardiology",
+            "routes": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "Cardiology"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Neurology",
+          "href": "/specialties/neurology",
+          "pageHeader": {
+            "title": "Neurology",
+            "routes": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "Neurology"
+              }
+            ]
+          }
+        },
+        {
+          "label": "Oncology",
+          "href": "/specialties/oncology",
+          "pageHeader": {
+            "title": "Oncology",
+            "routes": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "Oncology"
+              }
+            ]
+          }
+        }
+       
+      ]
+    },
+    {
+      "label": "Doctors",
+      "href": "/doctors",
+      "pageHeader": {
+        "title": "All Doctors",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Doctors"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Hospitals",
+      "href": "/hospitalSearch/",
+      "pageHeader": {
+        "title": "Hospital Search",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Hospitals"
+          }
+        ]
+      }
+    },
+    {
+      "label": "About",
+      "href": "/about",
+      "pageHeader": {
+        "title": "About Us",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "About"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Contact",
+      "href": "/contact",
+      "pageHeader": {
+        "title": "Contact Us",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "contact"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Support",
+      "href": "/support",
+      "pageHeader": {
+        "title": "Support",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Support"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Blogs",
+      "href": "https://blogs.aarogyaglobal.com",
+      "external": true,
+      "pageHeader": {
+        "title": "Blogs",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Blogs"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Partner With Us",
+      "href": "/partner/partnerWithUs",
+      "pageHeader": {
+        "title": "Partner With Us",
+        "routes": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Partner With Us"
+          }
+        ]
+      }
+    }
+  ],
+  "additionalPages": {
+    "notification": {
+      "title": "Notification",
+      "routes": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Notification"
+        }
+      ]
+    },
+    "appointment": {
+      "title": "Make An Appointment",
+      "routes": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Make An Appointment"
+        }
+      ]
+    },
+    "login": {
+      "title": "Login",
+      "routes": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Login"
+        }
+      ]
+    },
+    "doctorDetails": {
+      "title": "Doctor Details",
+      "routes": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Doctor Details"
+        }
+      ]
+    }
+  }
+}

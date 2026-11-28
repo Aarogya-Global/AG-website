@@ -1,0 +1,60 @@
+{
+  "logo": "/Logo.png",
+  "description": "Health without Boundaries, Care without Compromise",
+  "socials": [
+    {
+      "icon": "facebook",
+      "url": "#"
+    },
+    {
+      "icon": "x",
+      "url": "#"
+    },
+    {
+      "icon": "instagram",
+      "url": "#"
+    },
+    {
+      "icon": "linkedin",
+      "url": "#"
+    }
+  ],
+  "quickLinks": [
+    {
+      "label": "Top Doctors",
+      "url": "/doctors"
+    },
+    {
+      "label": "Why Choose Us",
+      "url": "/about"
+    },
+    {
+      "label": "Contact Detail",
+      "url": "/contact"
+    }
+  ],
+  "usefulLinks": [
+    {
+      "label": "Featured Hospitals",
+      "url": "/hospitalSearch/"
+    },
+    {
+      "label": "How It Works",
+      "url": "/#working-process"
+    },
+    {
+      "label": "Blogs",
+      "url": "https://blogs.aarogyaglobal.com",
+      "external": true
+    }
+  ],
+  "contact": {
+    "location": "3rd Floor, Orchid Centre, Rapid Metro Station, near IILM Institute, next to Sector 54, Sector 53, Gurugram, Haryana 122002",
+    "email": "aarogyaglobalforyou@gmail.com",
+    "phone": "+380 93 128 1076"
+  },
+  "bottomFooter": {
+    "privacyPolicy": "/privacy-policy",
+    "terms": "/terms-and-conditions"
+  }
+}

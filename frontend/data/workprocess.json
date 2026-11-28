@@ -1,0 +1,26 @@
+[
+  {
+    "id": "01",
+    "title": "Share Your Medical History",
+    "description": "Upload your reports and book a free consultation. Our doctors review your case to design a personalized treatment plan.",
+    "image": "/workprocess/img1.jpg"
+  },
+  {
+    "id": "02",
+    "title": "Get Expert Opinions",
+    "description": "Receive multiple opinions from top specialists, clear cost estimates, and visa support documents — tailored to your needs.",
+    "image": "/workprocess/img2.jpg"
+  },
+  {
+    "id": "03",
+    "title": "Travel to India",
+    "description": "We arrange your visa, airport pickup, hospital admission, and provide multilingual support throughout your stay.",
+    "image": "/workprocess/img3.jpg"
+  },
+  {
+    "id": "04",
+    "title": "Recover & Return Home Safely",
+    "description": "Our team supports recovery, virtual follow-ups, and smooth return travel, while partnering with your local doctors for ongoing care.",
+    "image": "/workprocess/img3.jpg"
+  }
+]

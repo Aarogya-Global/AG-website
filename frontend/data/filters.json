@@ -1,0 +1,58 @@
+{
+  "toggles": [
+    {
+      "label": "Treatment",
+      "value": "treatment"
+    },
+    {
+      "label": "Hospitals",
+      "value": "hospitals"
+    }
+  ],
+  "filters": [
+    {
+      "label": "Location",
+      "placeholder": "Select Location",
+      "options": [
+        "New Delhi, India",
+        "Gurugram, Delhi NCR",
+        "Mumbai, Maharashtra",
+        "Bangalore, Karnataka",
+        "Chennai, Tamil Nadu"
+      ]
+    },
+    {
+      "label": "Treatment",
+      "placeholder": "Select Treatment",
+      "options": [
+        "Cardiology",
+        "Orthopedics",
+        "Neurology",
+        "Oncology"
+      ]
+    },
+    {
+      "label": "Hospital",
+      "placeholder": "Select Hospital",
+      "options": [
+        "Fortis Memorial Research Institute",
+        "Medanta The Medicity",
+        "Max Super Speciality Hospital, Saket",
+        "Artemis Hospital",
+        "Apollo Hospital",
+        "Kokilaben Dhirubhai Ambani Hospital",
+        "Manipal Hospital",
+        "Narayana Health City",
+        "Gleneagles Global Health City"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "label": "Explore Doctors",
+      "variant": "secondary",
+      "icon": "ArrowRightIcon",
+      "href": "/partners"
+    }
+  ]
+}

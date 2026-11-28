@@ -1,0 +1,31 @@
+{
+  "sectionTitle": "Health without boundries, care without compromise",
+  "sectionSubtitle": "At Aarogya Global, we help patients from Africa and the Middle East access world-class medical treatment in India — quickly, affordably, and with complete peace of mind.",
+  "aboutLabel": "ABOUT AAROGYA GLOBAL",
+  "features": [
+    {
+      "icon": "/featurecards/globe.png",
+      "title": "Truly Global, Deeply Personal: ",
+      "description": "Our culturally diverse team from India, Africa, and the Middle East understands your needs and speaks your language — literally and figuratively."
+    },
+    {
+      "icon": "/featurecards/cross-shield.png",
+      "title": " Decades of Healthcare Expertise",
+      "description": "Backed by 40+ years of team experience across leading hospitals, lifesciences companies, and healthcare systems worldwide."
+    },
+    {
+      "icon": "/featurecards/customer-behavior.png",
+      "title": "End-to-End Care",
+      "description": "From choosing the right doctor to managing your visa, travel, and recovery — we handle every detail, so you can focus entirely on healing."
+    }
+  ],
+  "cta": {
+    "text": "View More About Us",
+    "link": "/about"
+  },
+  "emergency": {
+    "icon": "/featurecards/phone-big.svg",
+    "label": "Emergency Line",
+    "phone": "+380 93 128 1076"
+  }
+}

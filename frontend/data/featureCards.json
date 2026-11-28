@@ -1,0 +1,40 @@
+{
+  "cards": [
+    {
+      "id": "find-doctor",
+      "icon": "/featurecards/doctor.svg",
+      "title": "Find Doctor",
+      "description": "Browse through 100+ recognized specialists in India. Compare expertise, check profiles, and find the right doctor for your treatment needs.",
+      "cta": {
+        "label": "View All Doctors",
+        "href": "/doctors"
+      },
+      "backgroundColor": "bg-[#ECB2FF]",
+      "iconColor": "#000D44"
+    },
+    {
+      "id": "support",
+      "icon": "/featurecards/phone-big.svg",
+      "title": "Book Appointment",
+      "description": "Schedule a personalized consultation with trusted Indian doctors from the comfort of your home. Get clarity on treatment plans, costs, and next steps before you travel.",
+      "cta": {
+        "label": "Contact Us",
+        "href": "/contact"
+      },
+      "backgroundColor": "bg-[#92BDF6]",
+      "iconColor": "#000D44"
+    },
+    {
+      "id": "appointment",
+      "icon": "/featurecards/medical-history.svg",
+      "title": "Explore Treatment facilities",
+      "description": "Discover world-class hospitals and treatment centers in India. Learn about available specialties, advanced technologies, and personalized care options.",
+      "cta": {
+        "label": "View All Hospitals",
+        "href": "/hospitalSearch"
+      },
+      "backgroundColor": "bg-[#FEC091]",
+      "iconColor": "#000D44"
+    }
+  ]
+}
